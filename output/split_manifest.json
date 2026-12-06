@@ -1,0 +1,1247 @@
+{
+  "schema_version": 1,
+  "strategy": "subcategory_stratified_template_grouped_80_20",
+  "random_seed": 42,
+  "template_disjoint": true,
+  "source_jsonl": "oncorx_bench.jsonl",
+  "source_jsonl_sha256": "9d1dbe73a1b1e234e0d52f7745a86b69fd7e76f3fa24141d70fcad2616052ee7",
+  "template_assignment_manifest": "template_assignments.json",
+  "template_assignment_manifest_sha256": "c93c81c0706cf4a1c682c51d6c24dc33384ea352389a5dfae6b1552234299d3e",
+  "template_catalog_sha256": "2875fcc0858eced1e00a0cdfb61c4200014768ca27353cf07010065a62257aa2",
+  "row_counts": {
+    "full": 2000,
+    "train": 1600,
+    "test": 400
+  },
+  "subcategories": {
+    "C1.1_single_drug_simple": {
+      "total_rows": 150,
+      "train_rows": 120,
+      "test_rows": 30,
+      "train_template_ids": [
+        "C1.1_single_drug_simple:001",
+        "C1.1_single_drug_simple:003",
+        "C1.1_single_drug_simple:004",
+        "C1.1_single_drug_simple:005",
+        "C1.1_single_drug_simple:007",
+        "C1.1_single_drug_simple:008",
+        "C1.1_single_drug_simple:009",
+        "C1.1_single_drug_simple:010",
+        "C1.1_single_drug_simple:011",
+        "C1.1_single_drug_simple:012",
+        "C1.1_single_drug_simple:013",
+        "C1.1_single_drug_simple:014",
+        "C1.1_single_drug_simple:015",
+        "C1.1_single_drug_simple:016",
+        "C1.1_single_drug_simple:018",
+        "C1.1_single_drug_simple:019",
+        "C1.1_single_drug_simple:020",
+        "C1.1_single_drug_simple:021",
+        "C1.1_single_drug_simple:022",
+        "C1.1_single_drug_simple:023",
+        "C1.1_single_drug_simple:024",
+        "C1.1_single_drug_simple:025",
+        "C1.1_single_drug_simple:027",
+        "C1.1_single_drug_simple:029"
+      ],
+      "test_template_ids": [
+        "C1.1_single_drug_simple:000",
+        "C1.1_single_drug_simple:002",
+        "C1.1_single_drug_simple:006",
+        "C1.1_single_drug_simple:017",
+        "C1.1_single_drug_simple:026",
+        "C1.1_single_drug_simple:028"
+      ],
+      "train_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 120,
+        "uncertain_drugs": 0,
+        "certain_drugs": 120,
+        "positive_templates": [],
+        "negative_templates": [
+          "C1.1_single_drug_simple:001",
+          "C1.1_single_drug_simple:003",
+          "C1.1_single_drug_simple:004",
+          "C1.1_single_drug_simple:005",
+          "C1.1_single_drug_simple:007",
+          "C1.1_single_drug_simple:008",
+          "C1.1_single_drug_simple:009",
+          "C1.1_single_drug_simple:010",
+          "C1.1_single_drug_simple:011",
+          "C1.1_single_drug_simple:012",
+          "C1.1_single_drug_simple:013",
+          "C1.1_single_drug_simple:014",
+          "C1.1_single_drug_simple:015",
+          "C1.1_single_drug_simple:016",
+          "C1.1_single_drug_simple:018",
+          "C1.1_single_drug_simple:019",
+          "C1.1_single_drug_simple:020",
+          "C1.1_single_drug_simple:021",
+          "C1.1_single_drug_simple:022",
+          "C1.1_single_drug_simple:023",
+          "C1.1_single_drug_simple:024",
+          "C1.1_single_drug_simple:025",
+          "C1.1_single_drug_simple:027",
+          "C1.1_single_drug_simple:029"
+        ],
+        "planned_drugs": 34
+      },
+      "test_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 30,
+        "uncertain_drugs": 0,
+        "certain_drugs": 30,
+        "positive_templates": [],
+        "negative_templates": [
+          "C1.1_single_drug_simple:000",
+          "C1.1_single_drug_simple:002",
+          "C1.1_single_drug_simple:006",
+          "C1.1_single_drug_simple:017",
+          "C1.1_single_drug_simple:026",
+          "C1.1_single_drug_simple:028"
+        ],
+        "planned_drugs": 7
+      }
+    },
+    "C1.2_single_drug_dose": {
+      "total_rows": 200,
+      "train_rows": 160,
+      "test_rows": 40,
+      "train_template_ids": [
+        "C1.2_single_drug_dose:000",
+        "C1.2_single_drug_dose:001",
+        "C1.2_single_drug_dose:002",
+        "C1.2_single_drug_dose:003",
+        "C1.2_single_drug_dose:004",
+        "C1.2_single_drug_dose:005",
+        "C1.2_single_drug_dose:007",
+        "C1.2_single_drug_dose:009",
+        "C1.2_single_drug_dose:011",
+        "C1.2_single_drug_dose:012",
+        "C1.2_single_drug_dose:013",
+        "C1.2_single_drug_dose:014",
+        "C1.2_single_drug_dose:015",
+        "C1.2_single_drug_dose:016",
+        "C1.2_single_drug_dose:018",
+        "C1.2_single_drug_dose:019",
+        "C1.2_single_drug_dose:020",
+        "C1.2_single_drug_dose:021",
+        "C1.2_single_drug_dose:023",
+        "C1.2_single_drug_dose:024"
+      ],
+      "test_template_ids": [
+        "C1.2_single_drug_dose:006",
+        "C1.2_single_drug_dose:008",
+        "C1.2_single_drug_dose:010",
+        "C1.2_single_drug_dose:017",
+        "C1.2_single_drug_dose:022"
+      ],
+      "train_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 160,
+        "uncertain_drugs": 0,
+        "certain_drugs": 160,
+        "positive_templates": [],
+        "negative_templates": [
+          "C1.2_single_drug_dose:000",
+          "C1.2_single_drug_dose:001",
+          "C1.2_single_drug_dose:002",
+          "C1.2_single_drug_dose:003",
+          "C1.2_single_drug_dose:004",
+          "C1.2_single_drug_dose:005",
+          "C1.2_single_drug_dose:007",
+          "C1.2_single_drug_dose:009",
+          "C1.2_single_drug_dose:011",
+          "C1.2_single_drug_dose:012",
+          "C1.2_single_drug_dose:013",
+          "C1.2_single_drug_dose:014",
+          "C1.2_single_drug_dose:015",
+          "C1.2_single_drug_dose:016",
+          "C1.2_single_drug_dose:018",
+          "C1.2_single_drug_dose:019",
+          "C1.2_single_drug_dose:020",
+          "C1.2_single_drug_dose:021",
+          "C1.2_single_drug_dose:023",
+          "C1.2_single_drug_dose:024"
+        ],
+        "planned_drugs": 71
+      },
+      "test_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 40,
+        "uncertain_drugs": 0,
+        "certain_drugs": 40,
+        "positive_templates": [],
+        "negative_templates": [
+          "C1.2_single_drug_dose:006",
+          "C1.2_single_drug_dose:008",
+          "C1.2_single_drug_dose:010",
+          "C1.2_single_drug_dose:017",
+          "C1.2_single_drug_dose:022"
+        ],
+        "planned_drugs": 16
+      }
+    },
+    "C1.3_two_drugs": {
+      "total_rows": 150,
+      "train_rows": 120,
+      "test_rows": 30,
+      "train_template_ids": [
+        "C1.3_two_drugs:000",
+        "C1.3_two_drugs:001",
+        "C1.3_two_drugs:002",
+        "C1.3_two_drugs:003",
+        "C1.3_two_drugs:004",
+        "C1.3_two_drugs:005",
+        "C1.3_two_drugs:006",
+        "C1.3_two_drugs:008",
+        "C1.3_two_drugs:009",
+        "C1.3_two_drugs:011",
+        "C1.3_two_drugs:012",
+        "C1.3_two_drugs:013",
+        "C1.3_two_drugs:014",
+        "C1.3_two_drugs:015",
+        "C1.3_two_drugs:017",
+        "C1.3_two_drugs:019",
+        "C1.3_two_drugs:020",
+        "C1.3_two_drugs:021",
+        "C1.3_two_drugs:022",
+        "C1.3_two_drugs:023",
+        "C1.3_two_drugs:024"
+      ],
+      "test_template_ids": [
+        "C1.3_two_drugs:007",
+        "C1.3_two_drugs:010",
+        "C1.3_two_drugs:016",
+        "C1.3_two_drugs:018"
+      ],
+      "train_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 120,
+        "uncertain_drugs": 0,
+        "certain_drugs": 240,
+        "positive_templates": [],
+        "negative_templates": [
+          "C1.3_two_drugs:000",
+          "C1.3_two_drugs:001",
+          "C1.3_two_drugs:002",
+          "C1.3_two_drugs:003",
+          "C1.3_two_drugs:004",
+          "C1.3_two_drugs:005",
+          "C1.3_two_drugs:006",
+          "C1.3_two_drugs:008",
+          "C1.3_two_drugs:009",
+          "C1.3_two_drugs:011",
+          "C1.3_two_drugs:012",
+          "C1.3_two_drugs:013",
+          "C1.3_two_drugs:014",
+          "C1.3_two_drugs:015",
+          "C1.3_two_drugs:017",
+          "C1.3_two_drugs:019",
+          "C1.3_two_drugs:020",
+          "C1.3_two_drugs:021",
+          "C1.3_two_drugs:022",
+          "C1.3_two_drugs:023",
+          "C1.3_two_drugs:024"
+        ],
+        "planned_drugs": 79
+      },
+      "test_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 30,
+        "uncertain_drugs": 0,
+        "certain_drugs": 60,
+        "positive_templates": [],
+        "negative_templates": [
+          "C1.3_two_drugs:007",
+          "C1.3_two_drugs:010",
+          "C1.3_two_drugs:016",
+          "C1.3_two_drugs:018"
+        ],
+        "planned_drugs": 10
+      }
+    },
+    "C1.4_supportive_care": {
+      "total_rows": 100,
+      "train_rows": 80,
+      "test_rows": 20,
+      "train_template_ids": [
+        "C1.4_supportive_care:000",
+        "C1.4_supportive_care:001",
+        "C1.4_supportive_care:002",
+        "C1.4_supportive_care:003",
+        "C1.4_supportive_care:004",
+        "C1.4_supportive_care:005",
+        "C1.4_supportive_care:006",
+        "C1.4_supportive_care:010",
+        "C1.4_supportive_care:011",
+        "C1.4_supportive_care:012",
+        "C1.4_supportive_care:013",
+        "C1.4_supportive_care:014",
+        "C1.4_supportive_care:015",
+        "C1.4_supportive_care:016",
+        "C1.4_supportive_care:018",
+        "C1.4_supportive_care:019"
+      ],
+      "test_template_ids": [
+        "C1.4_supportive_care:007",
+        "C1.4_supportive_care:008",
+        "C1.4_supportive_care:009",
+        "C1.4_supportive_care:017"
+      ],
+      "train_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 80,
+        "uncertain_drugs": 0,
+        "certain_drugs": 94,
+        "positive_templates": [],
+        "negative_templates": [
+          "C1.4_supportive_care:000",
+          "C1.4_supportive_care:001",
+          "C1.4_supportive_care:002",
+          "C1.4_supportive_care:003",
+          "C1.4_supportive_care:004",
+          "C1.4_supportive_care:005",
+          "C1.4_supportive_care:006",
+          "C1.4_supportive_care:010",
+          "C1.4_supportive_care:011",
+          "C1.4_supportive_care:012",
+          "C1.4_supportive_care:013",
+          "C1.4_supportive_care:014",
+          "C1.4_supportive_care:015",
+          "C1.4_supportive_care:016",
+          "C1.4_supportive_care:018",
+          "C1.4_supportive_care:019"
+        ],
+        "planned_drugs": 25
+      },
+      "test_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 20,
+        "uncertain_drugs": 0,
+        "certain_drugs": 30,
+        "positive_templates": [],
+        "negative_templates": [
+          "C1.4_supportive_care:007",
+          "C1.4_supportive_care:008",
+          "C1.4_supportive_care:009",
+          "C1.4_supportive_care:017"
+        ],
+        "planned_drugs": 30
+      }
+    },
+    "C2.1_dose_route_freq": {
+      "total_rows": 150,
+      "train_rows": 120,
+      "test_rows": 30,
+      "train_template_ids": [
+        "C2.1_dose_route_freq:000",
+        "C2.1_dose_route_freq:002",
+        "C2.1_dose_route_freq:003",
+        "C2.1_dose_route_freq:004",
+        "C2.1_dose_route_freq:005",
+        "C2.1_dose_route_freq:006",
+        "C2.1_dose_route_freq:007",
+        "C2.1_dose_route_freq:009",
+        "C2.1_dose_route_freq:010",
+        "C2.1_dose_route_freq:012",
+        "C2.1_dose_route_freq:013",
+        "C2.1_dose_route_freq:015",
+        "C2.1_dose_route_freq:017",
+        "C2.1_dose_route_freq:019"
+      ],
+      "test_template_ids": [
+        "C2.1_dose_route_freq:008",
+        "C2.1_dose_route_freq:014",
+        "C2.1_dose_route_freq:018"
+      ],
+      "train_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 120,
+        "uncertain_drugs": 0,
+        "certain_drugs": 138,
+        "positive_templates": [],
+        "negative_templates": [
+          "C2.1_dose_route_freq:000",
+          "C2.1_dose_route_freq:002",
+          "C2.1_dose_route_freq:003",
+          "C2.1_dose_route_freq:004",
+          "C2.1_dose_route_freq:005",
+          "C2.1_dose_route_freq:006",
+          "C2.1_dose_route_freq:007",
+          "C2.1_dose_route_freq:009",
+          "C2.1_dose_route_freq:010",
+          "C2.1_dose_route_freq:012",
+          "C2.1_dose_route_freq:013",
+          "C2.1_dose_route_freq:015",
+          "C2.1_dose_route_freq:017",
+          "C2.1_dose_route_freq:019"
+        ],
+        "planned_drugs": 65
+      },
+      "test_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 30,
+        "uncertain_drugs": 0,
+        "certain_drugs": 30,
+        "positive_templates": [],
+        "negative_templates": [
+          "C2.1_dose_route_freq:008",
+          "C2.1_dose_route_freq:014",
+          "C2.1_dose_route_freq:018"
+        ],
+        "planned_drugs": 0
+      }
+    },
+    "C2.2_titration_taper": {
+      "total_rows": 100,
+      "train_rows": 80,
+      "test_rows": 20,
+      "train_template_ids": [
+        "C2.2_titration_taper:000",
+        "C2.2_titration_taper:001",
+        "C2.2_titration_taper:002",
+        "C2.2_titration_taper:004",
+        "C2.2_titration_taper:006",
+        "C2.2_titration_taper:008",
+        "C2.2_titration_taper:009",
+        "C2.2_titration_taper:010",
+        "C2.2_titration_taper:011",
+        "C2.2_titration_taper:012",
+        "C2.2_titration_taper:013",
+        "C2.2_titration_taper:014"
+      ],
+      "test_template_ids": [
+        "C2.2_titration_taper:003",
+        "C2.2_titration_taper:005",
+        "C2.2_titration_taper:007"
+      ],
+      "train_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 80,
+        "uncertain_drugs": 0,
+        "certain_drugs": 95,
+        "positive_templates": [],
+        "negative_templates": [
+          "C2.2_titration_taper:000",
+          "C2.2_titration_taper:001",
+          "C2.2_titration_taper:002",
+          "C2.2_titration_taper:004",
+          "C2.2_titration_taper:006",
+          "C2.2_titration_taper:008",
+          "C2.2_titration_taper:009",
+          "C2.2_titration_taper:010",
+          "C2.2_titration_taper:011",
+          "C2.2_titration_taper:012",
+          "C2.2_titration_taper:013",
+          "C2.2_titration_taper:014"
+        ],
+        "planned_drugs": 14
+      },
+      "test_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 20,
+        "uncertain_drugs": 0,
+        "certain_drugs": 20,
+        "positive_templates": [],
+        "negative_templates": [
+          "C2.2_titration_taper:003",
+          "C2.2_titration_taper:005",
+          "C2.2_titration_taper:007"
+        ],
+        "planned_drugs": 6
+      }
+    },
+    "C2.3_prn_conditional": {
+      "total_rows": 100,
+      "train_rows": 80,
+      "test_rows": 20,
+      "train_template_ids": [
+        "C2.3_prn_conditional:000",
+        "C2.3_prn_conditional:001",
+        "C2.3_prn_conditional:002",
+        "C2.3_prn_conditional:003",
+        "C2.3_prn_conditional:004",
+        "C2.3_prn_conditional:005",
+        "C2.3_prn_conditional:007",
+        "C2.3_prn_conditional:008",
+        "C2.3_prn_conditional:009",
+        "C2.3_prn_conditional:011",
+        "C2.3_prn_conditional:012",
+        "C2.3_prn_conditional:014"
+      ],
+      "test_template_ids": [
+        "C2.3_prn_conditional:006",
+        "C2.3_prn_conditional:010",
+        "C2.3_prn_conditional:013"
+      ],
+      "train_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 80,
+        "uncertain_drugs": 0,
+        "certain_drugs": 99,
+        "positive_templates": [],
+        "negative_templates": [
+          "C2.3_prn_conditional:000",
+          "C2.3_prn_conditional:001",
+          "C2.3_prn_conditional:002",
+          "C2.3_prn_conditional:003",
+          "C2.3_prn_conditional:004",
+          "C2.3_prn_conditional:005",
+          "C2.3_prn_conditional:007",
+          "C2.3_prn_conditional:008",
+          "C2.3_prn_conditional:009",
+          "C2.3_prn_conditional:011",
+          "C2.3_prn_conditional:012",
+          "C2.3_prn_conditional:014"
+        ],
+        "planned_drugs": 0
+      },
+      "test_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 20,
+        "uncertain_drugs": 0,
+        "certain_drugs": 24,
+        "positive_templates": [],
+        "negative_templates": [
+          "C2.3_prn_conditional:006",
+          "C2.3_prn_conditional:010",
+          "C2.3_prn_conditional:013"
+        ],
+        "planned_drugs": 0
+      }
+    },
+    "C2.4_duration_stop": {
+      "total_rows": 100,
+      "train_rows": 80,
+      "test_rows": 20,
+      "train_template_ids": [
+        "C2.4_duration_stop:000",
+        "C2.4_duration_stop:002",
+        "C2.4_duration_stop:004",
+        "C2.4_duration_stop:005",
+        "C2.4_duration_stop:006",
+        "C2.4_duration_stop:007",
+        "C2.4_duration_stop:008",
+        "C2.4_duration_stop:009",
+        "C2.4_duration_stop:011",
+        "C2.4_duration_stop:012",
+        "C2.4_duration_stop:013",
+        "C2.4_duration_stop:014"
+      ],
+      "test_template_ids": [
+        "C2.4_duration_stop:001",
+        "C2.4_duration_stop:003",
+        "C2.4_duration_stop:010"
+      ],
+      "train_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 80,
+        "uncertain_drugs": 0,
+        "certain_drugs": 96,
+        "positive_templates": [],
+        "negative_templates": [
+          "C2.4_duration_stop:000",
+          "C2.4_duration_stop:002",
+          "C2.4_duration_stop:004",
+          "C2.4_duration_stop:005",
+          "C2.4_duration_stop:006",
+          "C2.4_duration_stop:007",
+          "C2.4_duration_stop:008",
+          "C2.4_duration_stop:009",
+          "C2.4_duration_stop:011",
+          "C2.4_duration_stop:012",
+          "C2.4_duration_stop:013",
+          "C2.4_duration_stop:014"
+        ],
+        "planned_drugs": 38
+      },
+      "test_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 20,
+        "uncertain_drugs": 0,
+        "certain_drugs": 20,
+        "positive_templates": [],
+        "negative_templates": [
+          "C2.4_duration_stop:001",
+          "C2.4_duration_stop:003",
+          "C2.4_duration_stop:010"
+        ],
+        "planned_drugs": 4
+      }
+    },
+    "C3.1_multi_drug_explicit": {
+      "total_rows": 150,
+      "train_rows": 120,
+      "test_rows": 30,
+      "train_template_ids": [
+        "C3.1_multi_drug_explicit:001",
+        "C3.1_multi_drug_explicit:002",
+        "C3.1_multi_drug_explicit:003",
+        "C3.1_multi_drug_explicit:004",
+        "C3.1_multi_drug_explicit:005",
+        "C3.1_multi_drug_explicit:006",
+        "C3.1_multi_drug_explicit:007",
+        "C3.1_multi_drug_explicit:009"
+      ],
+      "test_template_ids": [
+        "C3.1_multi_drug_explicit:000",
+        "C3.1_multi_drug_explicit:008"
+      ],
+      "train_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 120,
+        "uncertain_drugs": 0,
+        "certain_drugs": 274,
+        "positive_templates": [],
+        "negative_templates": [
+          "C3.1_multi_drug_explicit:001",
+          "C3.1_multi_drug_explicit:002",
+          "C3.1_multi_drug_explicit:003",
+          "C3.1_multi_drug_explicit:004",
+          "C3.1_multi_drug_explicit:005",
+          "C3.1_multi_drug_explicit:006",
+          "C3.1_multi_drug_explicit:007",
+          "C3.1_multi_drug_explicit:009"
+        ],
+        "planned_drugs": 67
+      },
+      "test_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 30,
+        "uncertain_drugs": 0,
+        "certain_drugs": 73,
+        "positive_templates": [],
+        "negative_templates": [
+          "C3.1_multi_drug_explicit:000",
+          "C3.1_multi_drug_explicit:008"
+        ],
+        "planned_drugs": 0
+      }
+    },
+    "C3.2_regimen_acronym_only": {
+      "total_rows": 150,
+      "train_rows": 120,
+      "test_rows": 30,
+      "train_template_ids": [
+        "C3.2_regimen_acronym_only:001",
+        "C3.2_regimen_acronym_only:002",
+        "C3.2_regimen_acronym_only:003",
+        "C3.2_regimen_acronym_only:005",
+        "C3.2_regimen_acronym_only:006",
+        "C3.2_regimen_acronym_only:007",
+        "C3.2_regimen_acronym_only:008",
+        "C3.2_regimen_acronym_only:009"
+      ],
+      "test_template_ids": [
+        "C3.2_regimen_acronym_only:000",
+        "C3.2_regimen_acronym_only:004"
+      ],
+      "train_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 120,
+        "uncertain_drugs": 0,
+        "certain_drugs": 300,
+        "positive_templates": [],
+        "negative_templates": [
+          "C3.2_regimen_acronym_only:001",
+          "C3.2_regimen_acronym_only:002",
+          "C3.2_regimen_acronym_only:003",
+          "C3.2_regimen_acronym_only:005",
+          "C3.2_regimen_acronym_only:006",
+          "C3.2_regimen_acronym_only:007",
+          "C3.2_regimen_acronym_only:008",
+          "C3.2_regimen_acronym_only:009"
+        ],
+        "planned_drugs": 90
+      },
+      "test_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 30,
+        "uncertain_drugs": 0,
+        "certain_drugs": 60,
+        "positive_templates": [],
+        "negative_templates": [
+          "C3.2_regimen_acronym_only:000",
+          "C3.2_regimen_acronym_only:004"
+        ],
+        "planned_drugs": 0
+      }
+    },
+    "C3.3_regimen_partial": {
+      "total_rows": 100,
+      "train_rows": 80,
+      "test_rows": 20,
+      "train_template_ids": [
+        "C3.3_regimen_partial:001",
+        "C3.3_regimen_partial:002",
+        "C3.3_regimen_partial:004",
+        "C3.3_regimen_partial:005",
+        "C3.3_regimen_partial:006",
+        "C3.3_regimen_partial:007",
+        "C3.3_regimen_partial:008",
+        "C3.3_regimen_partial:009"
+      ],
+      "test_template_ids": [
+        "C3.3_regimen_partial:000",
+        "C3.3_regimen_partial:003"
+      ],
+      "train_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 80,
+        "uncertain_drugs": 0,
+        "certain_drugs": 160,
+        "positive_templates": [],
+        "negative_templates": [
+          "C3.3_regimen_partial:001",
+          "C3.3_regimen_partial:002",
+          "C3.3_regimen_partial:004",
+          "C3.3_regimen_partial:005",
+          "C3.3_regimen_partial:006",
+          "C3.3_regimen_partial:007",
+          "C3.3_regimen_partial:008",
+          "C3.3_regimen_partial:009"
+        ],
+        "planned_drugs": 80
+      },
+      "test_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 20,
+        "uncertain_drugs": 0,
+        "certain_drugs": 40,
+        "positive_templates": [],
+        "negative_templates": [
+          "C3.3_regimen_partial:000",
+          "C3.3_regimen_partial:003"
+        ],
+        "planned_drugs": 0
+      }
+    },
+    "C3.4_cycles_lines_intent": {
+      "total_rows": 50,
+      "train_rows": 40,
+      "test_rows": 10,
+      "train_template_ids": [
+        "C3.4_cycles_lines_intent:001",
+        "C3.4_cycles_lines_intent:002",
+        "C3.4_cycles_lines_intent:003",
+        "C3.4_cycles_lines_intent:004",
+        "C3.4_cycles_lines_intent:005",
+        "C3.4_cycles_lines_intent:007",
+        "C3.4_cycles_lines_intent:008",
+        "C3.4_cycles_lines_intent:009"
+      ],
+      "test_template_ids": [
+        "C3.4_cycles_lines_intent:000",
+        "C3.4_cycles_lines_intent:006"
+      ],
+      "train_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 40,
+        "uncertain_drugs": 0,
+        "certain_drugs": 110,
+        "positive_templates": [],
+        "negative_templates": [
+          "C3.4_cycles_lines_intent:001",
+          "C3.4_cycles_lines_intent:002",
+          "C3.4_cycles_lines_intent:003",
+          "C3.4_cycles_lines_intent:004",
+          "C3.4_cycles_lines_intent:005",
+          "C3.4_cycles_lines_intent:007",
+          "C3.4_cycles_lines_intent:008",
+          "C3.4_cycles_lines_intent:009"
+        ],
+        "planned_drugs": 20
+      },
+      "test_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 10,
+        "uncertain_drugs": 0,
+        "certain_drugs": 40,
+        "positive_templates": [],
+        "negative_templates": [
+          "C3.4_cycles_lines_intent:000",
+          "C3.4_cycles_lines_intent:006"
+        ],
+        "planned_drugs": 10
+      }
+    },
+    "C4.1_discontinued_hold": {
+      "total_rows": 100,
+      "train_rows": 80,
+      "test_rows": 20,
+      "train_template_ids": [
+        "C4.1_discontinued_hold:000",
+        "C4.1_discontinued_hold:001",
+        "C4.1_discontinued_hold:002",
+        "C4.1_discontinued_hold:003",
+        "C4.1_discontinued_hold:007",
+        "C4.1_discontinued_hold:008",
+        "C4.1_discontinued_hold:009",
+        "C4.1_discontinued_hold:010",
+        "C4.1_discontinued_hold:011",
+        "C4.1_discontinued_hold:012",
+        "C4.1_discontinued_hold:013",
+        "C4.1_discontinued_hold:014",
+        "C4.1_discontinued_hold:015",
+        "C4.1_discontinued_hold:016",
+        "C4.1_discontinued_hold:017",
+        "C4.1_discontinued_hold:018"
+      ],
+      "test_template_ids": [
+        "C4.1_discontinued_hold:004",
+        "C4.1_discontinued_hold:005",
+        "C4.1_discontinued_hold:006",
+        "C4.1_discontinued_hold:019"
+      ],
+      "train_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 80,
+        "uncertain_drugs": 0,
+        "certain_drugs": 96,
+        "positive_templates": [],
+        "negative_templates": [
+          "C4.1_discontinued_hold:000",
+          "C4.1_discontinued_hold:001",
+          "C4.1_discontinued_hold:002",
+          "C4.1_discontinued_hold:003",
+          "C4.1_discontinued_hold:007",
+          "C4.1_discontinued_hold:008",
+          "C4.1_discontinued_hold:009",
+          "C4.1_discontinued_hold:010",
+          "C4.1_discontinued_hold:011",
+          "C4.1_discontinued_hold:012",
+          "C4.1_discontinued_hold:013",
+          "C4.1_discontinued_hold:014",
+          "C4.1_discontinued_hold:015",
+          "C4.1_discontinued_hold:016",
+          "C4.1_discontinued_hold:017",
+          "C4.1_discontinued_hold:018"
+        ],
+        "planned_drugs": 2
+      },
+      "test_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 20,
+        "uncertain_drugs": 0,
+        "certain_drugs": 33,
+        "positive_templates": [],
+        "negative_templates": [
+          "C4.1_discontinued_hold:004",
+          "C4.1_discontinued_hold:005",
+          "C4.1_discontinued_hold:006",
+          "C4.1_discontinued_hold:019"
+        ],
+        "planned_drugs": 5
+      }
+    },
+    "C4.2_allergy_adr": {
+      "total_rows": 80,
+      "train_rows": 64,
+      "test_rows": 16,
+      "train_template_ids": [
+        "C4.2_allergy_adr:000",
+        "C4.2_allergy_adr:001",
+        "C4.2_allergy_adr:005",
+        "C4.2_allergy_adr:006",
+        "C4.2_allergy_adr:007",
+        "C4.2_allergy_adr:008",
+        "C4.2_allergy_adr:009",
+        "C4.2_allergy_adr:010",
+        "C4.2_allergy_adr:011",
+        "C4.2_allergy_adr:012",
+        "C4.2_allergy_adr:013",
+        "C4.2_allergy_adr:014",
+        "C4.2_allergy_adr:015"
+      ],
+      "test_template_ids": [
+        "C4.2_allergy_adr:002",
+        "C4.2_allergy_adr:003",
+        "C4.2_allergy_adr:004"
+      ],
+      "train_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 64,
+        "uncertain_drugs": 0,
+        "certain_drugs": 69,
+        "positive_templates": [],
+        "negative_templates": [
+          "C4.2_allergy_adr:000",
+          "C4.2_allergy_adr:001",
+          "C4.2_allergy_adr:005",
+          "C4.2_allergy_adr:006",
+          "C4.2_allergy_adr:007",
+          "C4.2_allergy_adr:008",
+          "C4.2_allergy_adr:009",
+          "C4.2_allergy_adr:010",
+          "C4.2_allergy_adr:011",
+          "C4.2_allergy_adr:012",
+          "C4.2_allergy_adr:013",
+          "C4.2_allergy_adr:014",
+          "C4.2_allergy_adr:015"
+        ],
+        "planned_drugs": 0
+      },
+      "test_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 16,
+        "uncertain_drugs": 0,
+        "certain_drugs": 26,
+        "positive_templates": [],
+        "negative_templates": [
+          "C4.2_allergy_adr:002",
+          "C4.2_allergy_adr:003",
+          "C4.2_allergy_adr:004"
+        ],
+        "planned_drugs": 0
+      }
+    },
+    "C4.3_negated": {
+      "total_rows": 70,
+      "train_rows": 56,
+      "test_rows": 14,
+      "train_template_ids": [
+        "C4.3_negated:000",
+        "C4.3_negated:001",
+        "C4.3_negated:002",
+        "C4.3_negated:003",
+        "C4.3_negated:005",
+        "C4.3_negated:006",
+        "C4.3_negated:007",
+        "C4.3_negated:008",
+        "C4.3_negated:009",
+        "C4.3_negated:010",
+        "C4.3_negated:011",
+        "C4.3_negated:012",
+        "C4.3_negated:014",
+        "C4.3_negated:016",
+        "C4.3_negated:018",
+        "C4.3_negated:019"
+      ],
+      "test_template_ids": [
+        "C4.3_negated:013",
+        "C4.3_negated:015",
+        "C4.3_negated:017"
+      ],
+      "train_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 56,
+        "uncertain_drugs": 0,
+        "certain_drugs": 62,
+        "positive_templates": [],
+        "negative_templates": [
+          "C4.3_negated:000",
+          "C4.3_negated:001",
+          "C4.3_negated:002",
+          "C4.3_negated:003",
+          "C4.3_negated:005",
+          "C4.3_negated:006",
+          "C4.3_negated:007",
+          "C4.3_negated:008",
+          "C4.3_negated:009",
+          "C4.3_negated:010",
+          "C4.3_negated:011",
+          "C4.3_negated:012",
+          "C4.3_negated:014",
+          "C4.3_negated:016",
+          "C4.3_negated:018",
+          "C4.3_negated:019"
+        ],
+        "planned_drugs": 0
+      },
+      "test_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 14,
+        "uncertain_drugs": 0,
+        "certain_drugs": 14,
+        "positive_templates": [],
+        "negative_templates": [
+          "C4.3_negated:013",
+          "C4.3_negated:015",
+          "C4.3_negated:017"
+        ],
+        "planned_drugs": 0
+      }
+    },
+    "C4.4_med_history_conflict": {
+      "total_rows": 50,
+      "train_rows": 40,
+      "test_rows": 10,
+      "train_template_ids": [
+        "C4.4_med_history_conflict:000",
+        "C4.4_med_history_conflict:001",
+        "C4.4_med_history_conflict:003",
+        "C4.4_med_history_conflict:004",
+        "C4.4_med_history_conflict:005",
+        "C4.4_med_history_conflict:006",
+        "C4.4_med_history_conflict:007",
+        "C4.4_med_history_conflict:008"
+      ],
+      "test_template_ids": [
+        "C4.4_med_history_conflict:002",
+        "C4.4_med_history_conflict:009"
+      ],
+      "train_coverage": {
+        "uncertain_rows": 15,
+        "certain_rows": 25,
+        "uncertain_drugs": 15,
+        "certain_drugs": 86,
+        "positive_templates": [
+          "C4.4_med_history_conflict:001",
+          "C4.4_med_history_conflict:004",
+          "C4.4_med_history_conflict:005"
+        ],
+        "negative_templates": [
+          "C4.4_med_history_conflict:000",
+          "C4.4_med_history_conflict:003",
+          "C4.4_med_history_conflict:006",
+          "C4.4_med_history_conflict:007",
+          "C4.4_med_history_conflict:008"
+        ],
+        "planned_drugs": 10
+      },
+      "test_coverage": {
+        "uncertain_rows": 5,
+        "certain_rows": 5,
+        "uncertain_drugs": 5,
+        "certain_drugs": 15,
+        "positive_templates": [
+          "C4.4_med_history_conflict:002"
+        ],
+        "negative_templates": [
+          "C4.4_med_history_conflict:009"
+        ],
+        "planned_drugs": 5
+      }
+    },
+    "C5.1_abbreviations": {
+      "total_rows": 60,
+      "train_rows": 48,
+      "test_rows": 12,
+      "train_template_ids": [
+        "C5.1_abbreviations:002",
+        "C5.1_abbreviations:003",
+        "C5.1_abbreviations:004",
+        "C5.1_abbreviations:005",
+        "C5.1_abbreviations:006",
+        "C5.1_abbreviations:007",
+        "C5.1_abbreviations:008",
+        "C5.1_abbreviations:009",
+        "C5.1_abbreviations:010",
+        "C5.1_abbreviations:011",
+        "C5.1_abbreviations:012",
+        "C5.1_abbreviations:013"
+      ],
+      "test_template_ids": [
+        "C5.1_abbreviations:000",
+        "C5.1_abbreviations:001",
+        "C5.1_abbreviations:014"
+      ],
+      "train_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 48,
+        "uncertain_drugs": 0,
+        "certain_drugs": 75,
+        "positive_templates": [],
+        "negative_templates": [
+          "C5.1_abbreviations:002",
+          "C5.1_abbreviations:003",
+          "C5.1_abbreviations:004",
+          "C5.1_abbreviations:005",
+          "C5.1_abbreviations:006",
+          "C5.1_abbreviations:007",
+          "C5.1_abbreviations:008",
+          "C5.1_abbreviations:009",
+          "C5.1_abbreviations:010",
+          "C5.1_abbreviations:011",
+          "C5.1_abbreviations:012",
+          "C5.1_abbreviations:013"
+        ],
+        "planned_drugs": 15
+      },
+      "test_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 12,
+        "uncertain_drugs": 0,
+        "certain_drugs": 12,
+        "positive_templates": [],
+        "negative_templates": [
+          "C5.1_abbreviations:000",
+          "C5.1_abbreviations:001",
+          "C5.1_abbreviations:014"
+        ],
+        "planned_drugs": 6
+      }
+    },
+    "C5.2_brand_names": {
+      "total_rows": 60,
+      "train_rows": 48,
+      "test_rows": 12,
+      "train_template_ids": [
+        "C5.2_brand_names:000",
+        "C5.2_brand_names:001",
+        "C5.2_brand_names:003",
+        "C5.2_brand_names:004",
+        "C5.2_brand_names:005",
+        "C5.2_brand_names:006",
+        "C5.2_brand_names:007",
+        "C5.2_brand_names:008",
+        "C5.2_brand_names:009",
+        "C5.2_brand_names:011",
+        "C5.2_brand_names:012",
+        "C5.2_brand_names:013",
+        "C5.2_brand_names:014"
+      ],
+      "test_template_ids": [
+        "C5.2_brand_names:002",
+        "C5.2_brand_names:010"
+      ],
+      "train_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 48,
+        "uncertain_drugs": 0,
+        "certain_drugs": 50,
+        "positive_templates": [],
+        "negative_templates": [
+          "C5.2_brand_names:000",
+          "C5.2_brand_names:001",
+          "C5.2_brand_names:003",
+          "C5.2_brand_names:004",
+          "C5.2_brand_names:005",
+          "C5.2_brand_names:006",
+          "C5.2_brand_names:007",
+          "C5.2_brand_names:008",
+          "C5.2_brand_names:009",
+          "C5.2_brand_names:011",
+          "C5.2_brand_names:012",
+          "C5.2_brand_names:013",
+          "C5.2_brand_names:014"
+        ],
+        "planned_drugs": 19
+      },
+      "test_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 12,
+        "uncertain_drugs": 0,
+        "certain_drugs": 33,
+        "positive_templates": [],
+        "negative_templates": [
+          "C5.2_brand_names:002",
+          "C5.2_brand_names:010"
+        ],
+        "planned_drugs": 0
+      }
+    },
+    "C5.3_misspellings": {
+      "total_rows": 50,
+      "train_rows": 40,
+      "test_rows": 10,
+      "train_template_ids": [
+        "C5.3_misspellings:000",
+        "C5.3_misspellings:001",
+        "C5.3_misspellings:002",
+        "C5.3_misspellings:003",
+        "C5.3_misspellings:005",
+        "C5.3_misspellings:006",
+        "C5.3_misspellings:007",
+        "C5.3_misspellings:009",
+        "C5.3_misspellings:010",
+        "C5.3_misspellings:012",
+        "C5.3_misspellings:013",
+        "C5.3_misspellings:014"
+      ],
+      "test_template_ids": [
+        "C5.3_misspellings:004",
+        "C5.3_misspellings:008",
+        "C5.3_misspellings:011"
+      ],
+      "train_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 40,
+        "uncertain_drugs": 0,
+        "certain_drugs": 48,
+        "positive_templates": [],
+        "negative_templates": [
+          "C5.3_misspellings:000",
+          "C5.3_misspellings:001",
+          "C5.3_misspellings:002",
+          "C5.3_misspellings:003",
+          "C5.3_misspellings:005",
+          "C5.3_misspellings:006",
+          "C5.3_misspellings:007",
+          "C5.3_misspellings:009",
+          "C5.3_misspellings:010",
+          "C5.3_misspellings:012",
+          "C5.3_misspellings:013",
+          "C5.3_misspellings:014"
+        ],
+        "planned_drugs": 20
+      },
+      "test_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 10,
+        "uncertain_drugs": 0,
+        "certain_drugs": 10,
+        "positive_templates": [],
+        "negative_templates": [
+          "C5.3_misspellings:004",
+          "C5.3_misspellings:008",
+          "C5.3_misspellings:011"
+        ],
+        "planned_drugs": 0
+      }
+    },
+    "C5.4_high_noise": {
+      "total_rows": 30,
+      "train_rows": 24,
+      "test_rows": 6,
+      "train_template_ids": [
+        "C5.4_high_noise:001",
+        "C5.4_high_noise:002",
+        "C5.4_high_noise:003",
+        "C5.4_high_noise:004",
+        "C5.4_high_noise:005",
+        "C5.4_high_noise:006",
+        "C5.4_high_noise:007"
+      ],
+      "test_template_ids": [
+        "C5.4_high_noise:000"
+      ],
+      "train_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 24,
+        "uncertain_drugs": 0,
+        "certain_drugs": 116,
+        "positive_templates": [],
+        "negative_templates": [
+          "C5.4_high_noise:001",
+          "C5.4_high_noise:002",
+          "C5.4_high_noise:003",
+          "C5.4_high_noise:004",
+          "C5.4_high_noise:005",
+          "C5.4_high_noise:006",
+          "C5.4_high_noise:007"
+        ],
+        "planned_drugs": 8
+      },
+      "test_coverage": {
+        "uncertain_rows": 0,
+        "certain_rows": 6,
+        "uncertain_drugs": 0,
+        "certain_drugs": 30,
+        "positive_templates": [],
+        "negative_templates": [
+          "C5.4_high_noise:000"
+        ],
+        "planned_drugs": 0
+      }
+    }
+  },
+  "artifact_sha256": {
+    "oncorx_bench_full.csv": "5e9324e17f277ea2300c0274a72141920ab188cf2bbdc765d343a7ff2460ab55",
+    "oncorx_bench_test.csv": "3bd329650eaaa893f8c292b64e17b80320f0da1cd0598a982cb3340e13a72a24",
+    "oncorx_bench_test.jsonl": "8da487f8e1871b26e8a1e558cf8d9cfcf118cad221ad9124d44ef6017c39a103",
+    "oncorx_bench_train.csv": "3b1af3b074ae78fb7d430e565d8d3822838aac96888507ac5e9cb406aa485d20",
+    "oncorx_bench_train.jsonl": "2b7da26710c758a68aee75cdbecb6d3bc3666949fa4104b0ae9ee0344a88c7a7"
+  }
+}

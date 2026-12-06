@@ -1,0 +1,109 @@
+{
+  "canonical_jsonl_sha256": "9d1dbe73a1b1e234e0d52f7745a86b69fd7e76f3fa24141d70fcad2616052ee7",
+  "categories": 5,
+  "category_profile": {
+    "C1": {
+      "drug_objects": 774,
+      "mean_whitespace_terms": 6.5,
+      "regimen_objects": 0,
+      "rows": 600,
+      "sig_objects": 353,
+      "template_pool": 100
+    },
+    "C2": {
+      "drug_objects": 522,
+      "mean_whitespace_terms": 12.9,
+      "regimen_objects": 0,
+      "rows": 450,
+      "sig_objects": 503,
+      "template_pool": 65
+    },
+    "C3": {
+      "drug_objects": 1057,
+      "mean_whitespace_terms": 8.7,
+      "regimen_objects": 355,
+      "rows": 450,
+      "sig_objects": 106,
+      "template_pool": 40
+    },
+    "C4": {
+      "drug_objects": 421,
+      "mean_whitespace_terms": 7.9,
+      "regimen_objects": 5,
+      "rows": 300,
+      "sig_objects": 14,
+      "template_pool": 66
+    },
+    "C5": {
+      "drug_objects": 374,
+      "mean_whitespace_terms": 8.8,
+      "regimen_objects": 0,
+      "rows": 200,
+      "sig_objects": 91,
+      "template_pool": 53
+    }
+  },
+  "component_assignments": 720,
+  "configured_note_types_observed": 10,
+  "difficulty_distribution": {
+    "Easy": 350,
+    "Hard": 580,
+    "Medium": 840,
+    "Very Hard": 230
+  },
+  "drug_objects": 3148,
+  "explicit_drug_objects": 2528,
+  "knowledge_view_rows": {
+    "Conditions_And_Regimens.csv": 804,
+    "drug_table.csv": 241,
+    "regimen_projection_audit.csv": 2151,
+    "regimen_table.csv": 492
+  },
+  "mean_whitespace_terms": 8.9,
+  "median_whitespace_terms": 8.0,
+  "note_type_distribution": {
+    "allergy_note": 26,
+    "chemo_order": 364,
+    "discharge_summary": 79,
+    "medication_reconciliation": 87,
+    "nursing_note": 54,
+    "oncology_consult": 234,
+    "pharmacy_order": 261,
+    "progress_note": 447,
+    "telephone_encounter": 17,
+    "treatment_plan": 431
+  },
+  "regimen_inference_drug_objects": 620,
+  "regimen_objects": 360,
+  "samples": 2000,
+  "sig_objects": 1067,
+  "signature_fields": {
+    "cycle_day": 9,
+    "dose_unit": 1011,
+    "dose_value": 1011,
+    "duration": 106,
+    "frequency": 345,
+    "infusion_time": 5,
+    "prn": 143,
+    "route": 886,
+    "taper": 92
+  },
+  "status_distribution": {
+    "current": 1756,
+    "discontinued": 76,
+    "historical": 292,
+    "hold": 54,
+    "planned": 756,
+    "unknown": 214
+  },
+  "subcategories": 20,
+  "templates_configured": 324,
+  "uncertain_drug_objects": 20,
+  "uncertain_rows": 20,
+  "unique_components": 25,
+  "unique_evidence_surfaces_exact": 343,
+  "unique_explicit_drug_surfaces_exact": 323,
+  "unique_normalized_drugs": 152,
+  "unique_normalized_regimens": 20,
+  "unique_regimen_inference_surfaces_exact": 20
+}
